@@ -1,0 +1,212 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #080e24, #172b52, #321c55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 1px;
+}
+
+header h1 span {
+    color: #49d9ff;
+}
+
+header p {
+    color: #aab8d5;
+    margin-top: 8px;
+}
+
+.converter-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 24px;
+    text-align: left;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 10px;
+}
+
+.card-heading h2 {
+    font-size: 21px;
+}
+
+.live {
+    color: #45f2ad;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+label {
+    display: block;
+    color: #b6c8e7;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+input, select {
+    width: 100%;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #42577c;
+    outline: none;
+    background: #142746;
+    color: white;
+    font-size: 15px;
+}
+
+input:focus, select:focus {
+    border-color: #49d9ff;
+}
+
+input {
+    margin-bottom: 25px;
+}
+
+.currency-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.currency {
+    flex: 1;
+    min-width: 0;
+}
+
+#swapBtn {
+    margin-top: 27px;
+    width: 43px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background: #49d9ff;
+    color: #08152b;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#swapBtn:hover {
+    transform: rotate(180deg);
+}
+
+#convertBtn {
+    width: 100%;
+    padding: 16px;
+    margin-top: 28px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #398aff, #9c55ff);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#convertBtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px #398aff55;
+}
+
+#convertBtn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.result-box {
+    background: rgba(73, 217, 255, 0.09);
+    border: 1px solid rgba(73, 217, 255, 0.25);
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.result-box p {
+    color: #aabbd8;
+    font-size: 14px;
+}
+
+.result-box h2 {
+    color: #49d9ff;
+    font-size: 32px;
+    margin: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+#message {
+    text-align: center;
+    color: #aabbd8;
+    font-size: 12px;
+    margin-top: 18px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #9eafd0;
+    font-size: 12px;
+}
+
+@media (max-width: 500px) {
+    .converter-card {
+        padding: 20px 15px;
+    }
+
+    .currency-box {
+        flex-wrap: wrap;
+    }
+
+    .currency {
+        flex-basis: 100%;
+    }
+
+    #swapBtn {
+        margin: 0 auto;
+        transform: rotate(90deg);
+    }
+
+    #swapBtn:hover {
+        transform: rotate(270deg);
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+}
